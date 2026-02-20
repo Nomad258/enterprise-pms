@@ -1,0 +1,414 @@
+{
+    "welcome": "مرحباً بكم في نظام إدارة الممتلكات",
+    "dashboard": "لوحة التحكم",
+    "login": "تسجيل الدخول",
+    "selectLanguage": "اختر اللغة",
+    "logout": "تسجيل الخروج",
+    "search": "بحث",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "view": "عرض",
+    "back": "رجوع",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "noData": "لا توجد بيانات متاحة",
+    "confirm": "تأكيد",
+    "actions": "إجراءات",
+    "export": "تصدير",
+    "import": "استيراد",
+    "refresh": "تحديث",
+    "close": "إغلاق",
+    "yes": "نعم",
+    "no": "لا",
+    "all": "الكل",
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "properties": "العقارات",
+        "allProperties": "جميع العقارات",
+        "addProperty": "إضافة عقار",
+        "bookings": "الحجوزات",
+        "listView": "عرض القائمة",
+        "calendar": "التقويم",
+        "newBooking": "حجز جديد",
+        "guests": "الضيوف",
+        "housekeeping": "التدبير المنزلي",
+        "maintenance": "الصيانة",
+        "invoices": "الفواتير",
+        "payments": "المدفوعات",
+        "reports": "التقارير",
+        "channelManager": "مدير القنوات",
+        "settings": "الإعدادات",
+        "users": "المستخدمون",
+        "roles": "الأدوار",
+        "integrations": "التكاملات",
+        "general": "عام",
+        "operations": "العمليات",
+        "financial": "المالية",
+        "analytics": "التحليلات",
+        "plan": "الخطة"
+    },
+    "properties": {
+        "title": "العقارات",
+        "subtitle": "إدارة عقاراتك ومتابعة أدائها",
+        "addProperty": "إضافة عقار",
+        "searchProperties": "بحث في العقارات...",
+        "totalUnits": "الوحدات",
+        "occupancy": "الإشغال",
+        "revpar": "إيراد الغرفة المتاحة",
+        "gridView": "عرض شبكي",
+        "listView": "عرض قائمة"
+    },
+    "bookings": {
+        "title": "الحجوزات",
+        "subtitle": "إدارة الحجوزات وإقامات الضيوف",
+        "newBooking": "حجز جديد",
+        "searchBookings": "بحث في الحجوزات...",
+        "allBookings": "جميع الحجوزات",
+        "upcoming": "القادمة",
+        "inHouse": "في الإقامة",
+        "past": "السابقة",
+        "confirmationNumber": "رقم التأكيد",
+        "guest": "الضيف",
+        "dates": "التواريخ",
+        "nights": "ليالي",
+        "status": "الحالة",
+        "source": "المصدر",
+        "total": "الإجمالي",
+        "balance": "الرصيد",
+        "paid": "مدفوع",
+        "calendarView": "عرض التقويم",
+        "filters": "تصفية"
+    },
+    "guests": {
+        "title": "الضيوف",
+        "subtitle": "إدارة ملفات الضيوف وتفضيلاتهم",
+        "addGuest": "إضافة ضيف",
+        "searchGuests": "بحث في الضيوف...",
+        "contact": "جهة الاتصال",
+        "type": "النوع",
+        "stays": "إقامات",
+        "revenue": "الإيرادات",
+        "lastStay": "آخر إقامة",
+        "vip": "ضيف مميز",
+        "regular": "عادي",
+        "corporate": "شركات",
+        "repeat": "متكرر"
+    },
+    "channels": {
+        "title": "مدير القنوات",
+        "subtitle": "ربط ومزامنة عقاراتك مع منصات السفر عبر الإنترنت",
+        "availableChannels": "القنوات المتاحة",
+        "connected": "متصل",
+        "errors": "أخطاء",
+        "availableToConnect": "متاح للاتصال",
+        "connect": "اتصال",
+        "disconnect": "قطع الاتصال",
+        "syncNow": "مزامنة الآن",
+        "syncing": "جاري المزامنة...",
+        "lastSynced": "آخر مزامنة",
+        "never": "لم يتم بعد"
+    },
+    "dashboard_page": {
+        "title": "لوحة التحكم",
+        "subtitle": "مرحباً بعودتك! إليك ما يحدث في عقارك اليوم.",
+        "occupancyRate": "معدل الإشغال",
+        "adr": "متوسط سعر الغرفة",
+        "revpar": "إيراد الغرفة المتاحة",
+        "revenue": "الإيرادات",
+        "arrivals": "وصول اليوم",
+        "departures": "مغادرات اليوم",
+        "inHouse": "في الإقامة",
+        "recentBookings": "الحجوزات الأخيرة",
+        "upcomingCheckins": "الوصول القادم",
+        "fromLastMonth": "من الشهر الماضي",
+        "rooms": "غرف",
+        "guests": "ضيوف"
+    },
+    "auth": {
+        "signIn": "تسجيل الدخول",
+        "signInSubtitle": "أدخل بريدك الإلكتروني وكلمة المرور للوصول إلى حسابك",
+        "email": "البريد الإلكتروني",
+        "emailPlaceholder": "اسم@شركة.كوم",
+        "password": "كلمة المرور",
+        "passwordPlaceholder": "أدخل كلمة المرور",
+        "loginButton": "تسجيل الدخول",
+        "rememberMe": "تذكرني",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "noAccount": "ليس لديك حساب؟",
+        "contactSales": "اتصل بالمبيعات",
+        "invalidCredentials": "بريد إلكتروني أو كلمة مرور غير صحيحة",
+        "loginFailed": "فشل تسجيل الدخول. يرجى المحاولة مرة أخرى.",
+        "sessionExpired": "انتهت الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+        "copyright": "© 2024 PMS Platform. جميع الحقوق محفوظة.",
+        "platformName": "نظام إدارة الممتلكات"
+    },
+    "status": {
+        "active": "نشط",
+        "inactive": "غير نشط",
+        "confirmed": "مؤكد",
+        "checked_in": "تم الوصول",
+        "checked_out": "تم المغادرة",
+        "cancelled": "ملغى",
+        "tentative": "مبدئي",
+        "no_show": "لم يحضر",
+        "connected": "متصل",
+        "disconnected": "غير متصل",
+        "syncing": "جاري المزامنة",
+        "error": "خطأ",
+        "pending": "قيد الانتظار",
+        "in_progress": "قيد التنفيذ",
+        "completed": "مكتمل",
+        "open": "مفتوح",
+        "assigned": "معيّن",
+        "paid": "مدفوع",
+        "sent": "مرسل",
+        "draft": "مسودة",
+        "overdue": "متأخر"
+    },
+    "header": {
+        "searchGuests": "بحث عن ضيوف",
+        "searchProperties": "بحث عن عقارات",
+        "quickActions": "إجراءات سريعة",
+        "newBooking": "حجز جديد",
+        "newGuest": "ضيف جديد",
+        "switchProperty": "تغيير العقار",
+        "selectProperty": "اختر العقار"
+    },
+    "propertyForm": {
+        "title": "إضافة عقار جديد",
+        "subtitle": "إنشاء عقار جديد لإدارته في النظام",
+        "name": {
+            "label": "اسم العقار",
+            "placeholder": "الجراند أوتيل"
+        },
+        "code": {
+            "label": "رمز العقار",
+            "placeholder": "GH001",
+            "description": "معرف فريد لهذا العقار"
+        },
+        "type": {
+            "label": "نوع العقار",
+            "placeholder": "اختر نوع العقار"
+        },
+        "types": {
+            "hotel": "فندق",
+            "resort": "منتجع",
+            "apartment": "شقة",
+            "villa": "فيلا"
+        },
+        "location": "الموقع",
+        "address": {
+            "label": "العنوان",
+            "placeholder": "١٢٣ شارع الرئيسي"
+        },
+        "city": {
+            "label": "المدينة",
+            "placeholder": "دبي"
+        },
+        "country": {
+            "label": "الدولة",
+            "placeholder": "الإمارات العربية المتحدة"
+        },
+        "createButton": "إنشاء العقار",
+        "creating": "جاري الإنشاء...",
+        "success": "تم إنشاء العقار بنجاح"
+    },
+    "bookingForm": {
+        "title": "حجز جديد",
+        "subtitle": "إنشاء حجز جديد لضيف",
+        "guestEmail": {
+            "label": "البريد الإلكتروني للضيف",
+            "placeholder": "guest@example.com",
+            "description": "سنبحث عن الضيوف الحاليين بواسطة البريد الإلكتروني"
+        },
+        "property": {
+            "label": "العقار",
+            "placeholder": "اختر العقار"
+        },
+        "dates": "التواريخ",
+        "checkIn": "تسجيل الوصول",
+        "checkOut": "تسجيل المغادرة",
+        "adults": "البالغين",
+        "children": "الأطفال",
+        "createButton": "إنشاء الحجز",
+        "creating": "جاري الإنشاء...",
+        "success": "تم إنشاء الحجز بنجاح"
+    },
+    "settings": {
+        "title": "الإعدادات",
+        "subtitle": "إدارة حسابك وإعدادات المنشأة",
+        "tabs": {
+            "general": "عام",
+            "property": "العقار",
+            "users": "المستخدمون",
+            "roles": "الأدوار",
+            "notifications": "الإشعارات",
+            "integrations": "التكاملات"
+        },
+        "general": {
+            "title": "الإعدادات العامة",
+            "subtitle": "إدارة الإعدادات العامة لمؤسستك",
+            "orgName": "اسم المؤسسة",
+            "contactEmail": "البريد الإلكتروني للتواصل",
+            "timezone": "المنطقة الزمنية",
+            "selectTimezone": "اختر المنطقة الزمنية",
+            "currency": "العملة الافتراضية",
+            "selectCurrency": "اختر العملة",
+            "darkMode": "الوضع الداكن",
+            "darkModeDesc": "تفعيل الوضع الداكن للواجهة",
+            "saveChanges": "حفظ التغييرات"
+        },
+        "property": {
+            "title": "إعدادات العقار",
+            "subtitle": "تكوين الإعدادات الافتراضية لعقاراتك",
+            "checkinTime": "وقت تسجيل الوصول الافتراضي",
+            "checkoutTime": "وقت تسجيل المغادرة الافتراضي",
+            "autoAssign": "تعيين الغرف تلقائياً",
+            "autoAssignDesc": "تعيين الغرف المتاحة تلقائياً عند الوصول",
+            "requireDeposit": "إيداع مطلوب",
+            "requireDepositDesc": "طلب إيداع للحجوزات عبر الإنترنت"
+        },
+        "users": {
+            "title": "إدارة المستخدمين",
+            "subtitle": "إدارة المستخدمين ووصولهم إلى النظام",
+            "comingSoon": "إدارة المستخدمين قريباً..."
+        },
+        "roles": {
+            "title": "إدارة الأدوار",
+            "subtitle": "تكوين الأدوار والصلاحيات",
+            "comingSoon": "إدارة الأدوار قريباً..."
+        },
+        "notifications": {
+            "title": "إعدادات الإشعارات",
+            "subtitle": "تكوين متى وكيف تتلقى الإشعارات",
+            "email": "إشعارات البريد الإلكتروني",
+            "emailDesc": "تلقي الإشعارات عبر البريد الإلكتروني",
+            "newBooking": "تنبيهات الحجوزات الجديدة",
+            "newBookingDesc": "إشعار عند إجراء حجز جديد",
+            "checkinReminders": "تذكيرات الوصول",
+            "checkinRemindersDesc": "تذكير بالوصول القادم",
+            "maintenanceAlerts": "تنبيهات الصيانة",
+            "maintenanceAlertsDesc": "إشعار بطلبات الصيانة الجديدة"
+        },
+        "integrations": {
+            "title": "التكاملات",
+            "subtitle": "الاتصال بالخدمات الخارجية",
+            "configure": "تكوين",
+            "connect": "اتصال",
+            "paymentProcessing": "معالجة المدفوعات",
+            "channelManager": "مدير القنوات"
+        }
+    },
+    "housekeeping": {
+        "title": "التدبير المنزلي",
+        "subtitle": "إدارة مهام تنظيف وتفتيش الغرف",
+        "stats": {
+            "clean": "نظيف",
+            "dirty": "متسخ",
+            "inspected": "تم التفتيش",
+            "inProgress": "قيد التنفيذ"
+        },
+        "tabs": {
+            "tasks": "المهام",
+            "schedule": "الجدول",
+            "staff": "الموظفون"
+        },
+        "table": {
+            "room": "الغرفة",
+            "taskType": "نوع المهمة",
+            "priority": "الأولوية",
+            "status": "الحالة",
+            "assignedTo": "معيّن لـ",
+            "estTime": "الوقت المقدر",
+            "unassigned": "غير معيّن"
+        },
+        "taskTypes": {
+            "cleaning": "تنظيف",
+            "deep_clean": "تنظيف عميق",
+            "inspection": "تفتيش",
+            "turndown": "خدمة المساء"
+        },
+        "schedule": {
+            "title": "الجدول اليومي",
+            "comingSoon": "عرض الجدول قريباً..."
+        },
+        "staffMgmt": {
+            "title": "إدارة الموظفين",
+            "comingSoon": "إدارة الموظفين قريباً..."
+        },
+        "min": "دقيقة"
+    },
+    "maintenance": {
+        "title": "الصيانة",
+        "subtitle": "تتبع وإدارة طلبات الصيانة",
+        "newTicket": "تذكرة جديدة",
+        "stats": {
+            "openTickets": "التذاكر المفتوحة",
+            "inProgress": "قيد التنفيذ",
+            "completedToday": "المكتملة اليوم",
+            "avgResolution": "متوسط الحل"
+        },
+        "tabs": {
+            "open": "مفتوحة",
+            "completed": "مكتملة",
+            "all": "جميع التذاكر"
+        },
+        "table": {
+            "ticketNumber": "رقم التذكرة",
+            "room": "الغرفة",
+            "issue": "المشكلة",
+            "category": "الفئة",
+            "priority": "الأولوية",
+            "status": "الحالة",
+            "assignedTo": "معيّن لـ",
+            "reported": "تم الإبلاغ",
+            "unassigned": "غير معيّن"
+        },
+        "categories": {
+            "plumbing": "سباكة",
+            "hvac": "تكييف",
+            "electrical": "كهرباء",
+            "general": "عام",
+            "furniture": "أثاث"
+        },
+        "priority": {
+            "urgent": "طارئ",
+            "high": "عالي",
+            "medium": "متوسط",
+            "normal": "عادي",
+            "low": "منخفض"
+        }
+    },
+    "invoices": {
+        "title": "الفواتير",
+        "subtitle": "إدارة الفواتير والمدفوعات",
+        "createInvoice": "إنشاء فاتورة",
+        "searchInvoices": "بحث في الفواتير...",
+        "stats": {
+            "totalOutstanding": "إجمالي المستحق",
+            "overdue": "متأخر",
+            "paidThisMonth": "المدفوع هذا الشهر",
+            "totalInvoices": "إجمالي الفواتير"
+        },
+        "tabs": {
+            "all": "الكل",
+            "draft": "مسودات",
+            "sent": "مرسلة",
+            "paid": "مدفوعة",
+            "overdue": "متأخرة"
+        },
+        "table": {
+            "invoiceNumber": "رقم الفاتورة",
+            "guest": "الضيف",
+            "issueDate": "تاريخ الإصدار",
+            "dueDate": "تاريخ الاستحقاق",
+            "status": "الحالة",
+            "total": "الإجمالي",
+            "balance": "الرصيد"
+        },
+        "filters": "تصفية"
+    }
+}

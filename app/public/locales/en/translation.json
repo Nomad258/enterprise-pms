@@ -1,0 +1,453 @@
+{
+    "welcome": "Welcome to PMS",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "selectLanguage": "Select Language",
+    "logout": "Logout",
+    "search": "Search",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "view": "View",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "noData": "No data available",
+    "confirm": "Confirm",
+    "actions": "Actions",
+    "export": "Export",
+    "import": "Import",
+    "refresh": "Refresh",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "nav": {
+        "dashboard": "Dashboard",
+        "properties": "Properties",
+        "allProperties": "All Properties",
+        "addProperty": "Add Property",
+        "bookings": "Bookings",
+        "listView": "List View",
+        "calendar": "Calendar",
+        "newBooking": "New Booking",
+        "guests": "Guests",
+        "housekeeping": "Housekeeping",
+        "maintenance": "Maintenance",
+        "invoices": "Invoices",
+        "payments": "Payments",
+        "reports": "Reports",
+        "channelManager": "Channel Manager",
+        "settings": "Settings",
+        "users": "Users",
+        "roles": "Roles",
+        "integrations": "Integrations",
+        "general": "General",
+        "operations": "Operations",
+        "financial": "Financial",
+        "analytics": "Analytics",
+        "plan": "Plan",
+        "nightAudit": "Night Audit",
+        "rates": "Rates"
+    },
+    "properties": {
+        "title": "Properties",
+        "subtitle": "Manage your properties and view their performance",
+        "addProperty": "Add Property",
+        "searchProperties": "Search properties...",
+        "totalUnits": "Units",
+        "occupancy": "Occupancy",
+        "revpar": "RevPAR",
+        "gridView": "Grid View",
+        "listView": "List View"
+    },
+    "bookings": {
+        "title": "Bookings",
+        "subtitle": "Manage reservations and guest stays",
+        "newBooking": "New Booking",
+        "searchBookings": "Search bookings...",
+        "allBookings": "All Bookings",
+        "upcoming": "Upcoming",
+        "inHouse": "In House",
+        "past": "Past",
+        "confirmationNumber": "Confirmation #",
+        "guest": "Guest",
+        "dates": "Dates",
+        "nights": "nights",
+        "status": "Status",
+        "source": "Source",
+        "total": "Total",
+        "balance": "Balance",
+        "paid": "Paid",
+        "calendarView": "Calendar View",
+        "filters": "Filters"
+    },
+    "guests": {
+        "title": "Guests",
+        "subtitle": "Manage guest profiles and preferences",
+        "addGuest": "Add Guest",
+        "searchGuests": "Search guests...",
+        "contact": "Contact",
+        "type": "Type",
+        "stays": "stays",
+        "revenue": "Revenue",
+        "lastStay": "Last Stay",
+        "vip": "VIP",
+        "regular": "Regular",
+        "corporate": "Corporate",
+        "repeat": "Repeat"
+    },
+    "channels": {
+        "title": "Channel Manager",
+        "subtitle": "Connect and sync your properties with OTA platforms",
+        "availableChannels": "Available Channels",
+        "connected": "Connected",
+        "errors": "Errors",
+        "availableToConnect": "Available to Connect",
+        "connect": "Connect",
+        "disconnect": "Disconnect",
+        "syncNow": "Sync Now",
+        "syncing": "Syncing...",
+        "lastSynced": "Last synced",
+        "never": "Never"
+    },
+    "dashboard_page": {
+        "title": "Dashboard",
+        "subtitle": "Welcome back! Here's what's happening at your property today.",
+        "occupancyRate": "Occupancy Rate",
+        "adr": "ADR",
+        "revpar": "RevPAR",
+        "revenue": "Revenue",
+        "arrivals": "Today's Arrivals",
+        "departures": "Today's Departures",
+        "inHouse": "In House",
+        "recentBookings": "Recent Bookings",
+        "upcomingCheckins": "Upcoming Check-ins",
+        "fromLastMonth": "from last month",
+        "rooms": "rooms",
+        "guests": "guests"
+    },
+    "reports": {
+        "title": "Reports",
+        "subtitle": "Financial and operational reporting",
+        "tabs": {
+            "ar": "A&R Aging",
+            "revenue": "Revenue",
+            "tax": "Tax Report",
+            "audit": "Night Audit"
+        }
+    },
+    "analytics": {
+        "title": "Analytics",
+        "subtitle": "Key performance indicators and insights",
+        "tabs": {
+            "overview": "Overview",
+            "revenue": "Revenue",
+            "occupancy": "Occupancy",
+            "pace": "Booking Pace"
+        }
+    },
+    "rates": {
+        "title": "Rate Management",
+        "subtitle": "Manage pricing and restrictions",
+        "tabs": {
+            "calendar": "Calendar",
+            "plans": "Rate Plans",
+            "seasons": "Seasons"
+        }
+    },
+    "payments": {
+        "title": "Payments",
+        "subtitle": "Track transactions and refunds",
+        "tabs": {
+            "transactions": "Transactions",
+            "methods": "Methods"
+        }
+    },
+    "auth": {
+        "signIn": "Sign In",
+        "signInSubtitle": "Enter your email and password to access your account",
+        "email": "Email",
+        "emailPlaceholder": "name@company.com",
+        "password": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "loginButton": "Sign In",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "noAccount": "Don't have an account?",
+        "contactSales": "Contact sales",
+        "invalidCredentials": "Invalid email or password",
+        "loginFailed": "Login failed. Please try again.",
+        "sessionExpired": "Session expired. Please login again.",
+        "copyright": "© 2024 PMS Platform. All rights reserved.",
+        "platformName": "PMS Platform"
+    },
+    "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "confirmed": "Confirmed",
+        "checked_in": "Checked In",
+        "checked_out": "Checked Out",
+        "cancelled": "Cancelled",
+        "tentative": "Tentative",
+        "no_show": "No Show",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "syncing": "Syncing",
+        "error": "Error",
+        "pending": "Pending",
+        "in_progress": "In Progress",
+        "completed": "Completed",
+        "open": "Open",
+        "assigned": "Assigned",
+        "paid": "Paid",
+        "sent": "Sent",
+        "draft": "Draft",
+        "overdue": "Overdue"
+    },
+    "header": {
+        "searchGuests": "Search Guests",
+        "searchProperties": "Search Properties",
+        "quickActions": "Quick Actions",
+        "newBooking": "New Booking",
+        "newGuest": "New Guest",
+        "switchProperty": "Switch Property",
+        "selectProperty": "Select Property"
+    },
+    "propertyForm": {
+        "title": "Add New Property",
+        "subtitle": "Create a new property to manage in your PMS",
+        "name": {
+            "label": "Property Name",
+            "placeholder": "Grand Hotel"
+        },
+        "code": {
+            "label": "Property Code",
+            "placeholder": "GH001",
+            "description": "Unique identifier for this property"
+        },
+        "type": {
+            "label": "Property Type",
+            "placeholder": "Select a property type"
+        },
+        "types": {
+            "hotel": "Hotel",
+            "resort": "Resort",
+            "apartment": "Apartment",
+            "villa": "Villa"
+        },
+        "location": "Location",
+        "address": {
+            "label": "Address",
+            "placeholder": "123 Main St"
+        },
+        "city": {
+            "label": "City",
+            "placeholder": "New York"
+        },
+        "country": {
+            "label": "Country",
+            "placeholder": "United States"
+        },
+        "createButton": "Create Property",
+        "creating": "Creating...",
+        "success": "Property created successfully"
+    },
+    "bookingForm": {
+        "title": "New Booking",
+        "subtitle": "Create a new reservation for a guest",
+        "guestEmail": {
+            "label": "Guest Email",
+            "placeholder": "guest@example.com",
+            "description": "We'll look up existing guests by email"
+        },
+        "property": {
+            "label": "Property",
+            "placeholder": "Select property"
+        },
+        "dates": "Dates",
+        "checkIn": "Check-in",
+        "checkOut": "Check-out",
+        "adults": "Adults",
+        "children": "Children",
+        "createButton": "Create Booking",
+        "creating": "Creating...",
+        "success": "Booking created successfully"
+    },
+    "settings": {
+        "title": "Settings",
+        "subtitle": "Manage your account and property settings",
+        "tabs": {
+            "general": "General",
+            "property": "Property",
+            "users": "Users",
+            "roles": "Roles",
+            "notifications": "Notifications",
+            "integrations": "Integrations"
+        },
+        "general": {
+            "title": "General Settings",
+            "subtitle": "Manage your organization's general settings",
+            "orgName": "Organization Name",
+            "contactEmail": "Contact Email",
+            "timezone": "Timezone",
+            "selectTimezone": "Select timezone",
+            "currency": "Default Currency",
+            "selectCurrency": "Select currency",
+            "darkMode": "Dark Mode",
+            "darkModeDesc": "Enable dark mode for the interface",
+            "saveChanges": "Save Changes"
+        },
+        "property": {
+            "title": "Property Settings",
+            "subtitle": "Configure default settings for your properties",
+            "checkinTime": "Default Check-in Time",
+            "checkoutTime": "Default Check-out Time",
+            "autoAssign": "Auto-assign Rooms",
+            "autoAssignDesc": "Automatically assign available rooms at check-in",
+            "requireDeposit": "Require Deposit",
+            "requireDepositDesc": "Require deposit for online bookings"
+        },
+        "users": {
+            "title": "User Management",
+            "subtitle": "Manage users and their access to the system",
+            "comingSoon": "User management coming soon..."
+        },
+        "roles": {
+            "title": "Role Management",
+            "subtitle": "Configure roles and permissions",
+            "comingSoon": "Role management coming soon..."
+        },
+        "notifications": {
+            "title": "Notification Settings",
+            "subtitle": "Configure when and how you receive notifications",
+            "email": "Email Notifications",
+            "emailDesc": "Receive notifications via email",
+            "newBooking": "New Booking Alerts",
+            "newBookingDesc": "Get notified when a new booking is made",
+            "checkinReminders": "Check-in Reminders",
+            "checkinRemindersDesc": "Get reminded of upcoming check-ins",
+            "maintenanceAlerts": "Maintenance Alerts",
+            "maintenanceAlertsDesc": "Get notified of new maintenance requests"
+        },
+        "integrations": {
+            "title": "Integrations",
+            "subtitle": "Connect with third-party services",
+            "configure": "Configure",
+            "connect": "Connect",
+            "paymentProcessing": "Payment processing",
+            "channelManager": "Channel manager"
+        }
+    },
+    "housekeeping": {
+        "title": "Housekeeping",
+        "subtitle": "Manage room cleaning and inspection tasks",
+        "stats": {
+            "clean": "Clean",
+            "dirty": "Dirty",
+            "inspected": "Inspected",
+            "inProgress": "In Progress"
+        },
+        "tabs": {
+            "tasks": "Tasks",
+            "schedule": "Schedule",
+            "staff": "Staff"
+        },
+        "table": {
+            "room": "Room",
+            "taskType": "Task Type",
+            "priority": "Priority",
+            "status": "Status",
+            "assignedTo": "Assigned To",
+            "estTime": "Est. Time",
+            "unassigned": "Unassigned"
+        },
+        "taskTypes": {
+            "cleaning": "Cleaning",
+            "deep_clean": "Deep Clean",
+            "inspection": "Inspection",
+            "turndown": "Turndown"
+        },
+        "schedule": {
+            "title": "Daily Schedule",
+            "comingSoon": "Schedule view coming soon..."
+        },
+        "staffMgmt": {
+            "title": "Staff Management",
+            "comingSoon": "Staff management coming soon..."
+        },
+        "min": "min"
+    },
+    "maintenance": {
+        "title": "Maintenance",
+        "subtitle": "Track and manage maintenance requests",
+        "newTicket": "New Ticket",
+        "stats": {
+            "openTickets": "Open Tickets",
+            "inProgress": "In Progress",
+            "completedToday": "Completed Today",
+            "avgResolution": "Avg Resolution"
+        },
+        "tabs": {
+            "open": "Open",
+            "completed": "Completed",
+            "all": "All Tickets"
+        },
+        "table": {
+            "ticketNumber": "Ticket #",
+            "room": "Room",
+            "issue": "Issue",
+            "category": "Category",
+            "priority": "Priority",
+            "status": "Status",
+            "assignedTo": "Assigned To",
+            "reported": "Reported",
+            "unassigned": "Unassigned"
+        },
+        "categories": {
+            "plumbing": "Plumbing",
+            "hvac": "HVAC",
+            "electrical": "Electrical",
+            "general": "General",
+            "furniture": "Furniture"
+        },
+        "priority": {
+            "urgent": "Urgent",
+            "high": "High",
+            "medium": "Medium",
+            "normal": "Normal",
+            "low": "Low"
+        }
+    },
+    "invoices": {
+        "title": "Invoices",
+        "subtitle": "Manage invoices and payments",
+        "createInvoice": "Create Invoice",
+        "searchInvoices": "Search invoices...",
+        "stats": {
+            "totalOutstanding": "Total Outstanding",
+            "overdue": "Overdue",
+            "paidThisMonth": "Paid This Month",
+            "totalInvoices": "Total Invoices"
+        },
+        "tabs": {
+            "all": "All",
+            "draft": "Draft",
+            "sent": "Sent",
+            "paid": "Paid",
+            "overdue": "Overdue"
+        },
+        "table": {
+            "invoiceNumber": "Invoice #",
+            "guest": "Guest",
+            "issueDate": "Issue Date",
+            "dueDate": "Due Date",
+            "status": "Status",
+            "total": "Total",
+            "balance": "Balance"
+        },
+        "filters": "Filters"
+    }
+}

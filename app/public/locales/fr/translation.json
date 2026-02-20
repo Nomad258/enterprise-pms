@@ -1,0 +1,453 @@
+{
+    "welcome": "Bienvenue au PMS",
+    "dashboard": "Tableau de Bord",
+    "login": "Connexion",
+    "selectLanguage": "Choisir la Langue",
+    "logout": "Déconnexion",
+    "search": "Rechercher",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "view": "Voir",
+    "back": "Retour",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "noData": "Aucune donnée disponible",
+    "confirm": "Confirmer",
+    "actions": "Actions",
+    "export": "Exporter",
+    "import": "Importer",
+    "refresh": "Actualiser",
+    "close": "Fermer",
+    "yes": "Oui",
+    "no": "Non",
+    "all": "Tout",
+    "nav": {
+        "dashboard": "Tableau de Bord",
+        "properties": "Propriétés",
+        "allProperties": "Toutes les Propriétés",
+        "addProperty": "Ajouter une Propriété",
+        "bookings": "Réservations",
+        "listView": "Vue Liste",
+        "calendar": "Calendrier",
+        "newBooking": "Nouvelle Réservation",
+        "guests": "Clients",
+        "housekeeping": "Ménage",
+        "maintenance": "Maintenance",
+        "invoices": "Factures",
+        "payments": "Paiements",
+        "reports": "Rapports",
+        "channelManager": "Gestionnaire de Canaux",
+        "settings": "Paramètres",
+        "users": "Utilisateurs",
+        "roles": "Rôles",
+        "integrations": "Intégrations",
+        "general": "Général",
+        "operations": "Opérations",
+        "financial": "Financier",
+        "analytics": "Analytique",
+        "plan": "Plan",
+        "nightAudit": "Clôture Journalière",
+        "rates": "Tarifs"
+    },
+    "properties": {
+        "title": "Propriétés",
+        "subtitle": "Gérez vos propriétés et visualisez leurs performances",
+        "addProperty": "Ajouter une Propriété",
+        "searchProperties": "Rechercher des propriétés...",
+        "totalUnits": "Unités",
+        "occupancy": "Taux d'occupation",
+        "revpar": "RevPAR",
+        "gridView": "Vue Grille",
+        "listView": "Vue Liste"
+    },
+    "bookings": {
+        "title": "Réservations",
+        "subtitle": "Gérez les réservations et les séjours des clients",
+        "newBooking": "Nouvelle Réservation",
+        "searchBookings": "Rechercher des réservations...",
+        "allBookings": "Toutes les Réservations",
+        "upcoming": "À venir",
+        "inHouse": "En cours",
+        "past": "Passées",
+        "confirmationNumber": "Confirmation #",
+        "guest": "Client",
+        "dates": "Dates",
+        "nights": "nuits",
+        "status": "Statut",
+        "source": "Source",
+        "total": "Total",
+        "balance": "Solde",
+        "paid": "Payé",
+        "calendarView": "Vue Calendrier",
+        "filters": "Filtres"
+    },
+    "guests": {
+        "title": "Clients",
+        "subtitle": "Gérez les profils et les préférences des clients",
+        "addGuest": "Ajouter un Client",
+        "searchGuests": "Rechercher des clients...",
+        "contact": "Contact",
+        "type": "Type",
+        "stays": "séjours",
+        "revenue": "Revenu",
+        "lastStay": "Dernier séjour",
+        "vip": "VIP",
+        "regular": "Régulier",
+        "corporate": "Entreprise",
+        "repeat": "Récurrent"
+    },
+    "channels": {
+        "title": "Gestionnaire de Canaux",
+        "subtitle": "Connectez et synchronisez vos propriétés avec les plateformes OTA",
+        "availableChannels": "Canaux Disponibles",
+        "connected": "Connecté",
+        "errors": "Erreurs",
+        "availableToConnect": "Disponible pour Connexion",
+        "connect": "Connecter",
+        "disconnect": "Déconnecter",
+        "syncNow": "Synchroniser",
+        "syncing": "Synchronisation...",
+        "lastSynced": "Dernière synchro",
+        "never": "Jamais"
+    },
+    "dashboard_page": {
+        "title": "Tableau de Bord",
+        "subtitle": "Bon retour ! Voici ce qui se passe dans votre propriété aujourd'hui.",
+        "occupancyRate": "Taux d'occupation",
+        "adr": "ADR",
+        "revpar": "RevPAR",
+        "revenue": "Revenus",
+        "arrivals": "Arrivées du jour",
+        "departures": "Départs du jour",
+        "inHouse": "En cours de séjour",
+        "recentBookings": "Réservations récentes",
+        "upcomingCheckins": "Arrivées à venir",
+        "fromLastMonth": "par rapport au mois dernier",
+        "rooms": "chambres",
+        "guests": "clients"
+    },
+    "reports": {
+        "title": "Rapports",
+        "subtitle": "Rapports financiers et opérationnels",
+        "tabs": {
+            "ar": "Balance Âgée",
+            "revenue": "Revenus",
+            "tax": "Taxes",
+            "audit": "Clôture Journalière"
+        }
+    },
+    "analytics": {
+        "title": "Analytique",
+        "subtitle": "Indicateurs clés de performance et analyses",
+        "tabs": {
+            "overview": "Vue d'ensemble",
+            "revenue": "Revenus",
+            "occupancy": "Occupation",
+            "pace": "Rythme de Réservation"
+        }
+    },
+    "rates": {
+        "title": "Gestion des Tarifs",
+        "subtitle": "Gérez les prix et les restrictions",
+        "tabs": {
+            "calendar": "Calendrier",
+            "plans": "Plans Tarifaires",
+            "seasons": "Saisons"
+        }
+    },
+    "payments": {
+        "title": "Paiements",
+        "subtitle": "Suivez les transactions et les remboursements",
+        "tabs": {
+            "transactions": "Transactions",
+            "methods": "Méthodes"
+        }
+    },
+    "auth": {
+        "signIn": "Se Connecter",
+        "signInSubtitle": "Entrez votre email et mot de passe pour accéder à votre compte",
+        "email": "Email",
+        "emailPlaceholder": "nom@compagnie.com",
+        "password": "Mot de passe",
+        "passwordPlaceholder": "Entrez votre mot de passe",
+        "loginButton": "Se Connecter",
+        "rememberMe": "Se souvenir de moi",
+        "forgotPassword": "Mot de passe oublié ?",
+        "noAccount": "Pas de compte ?",
+        "contactSales": "Contacter les ventes",
+        "invalidCredentials": "Email ou mot de passe invalide",
+        "loginFailed": "Échec de connexion. Veuillez réessayer.",
+        "sessionExpired": "Session expirée. Veuillez vous reconnecter.",
+        "copyright": "© 2024 PMS Platform. Tous droits réservés.",
+        "platformName": "PMS Platform"
+    },
+    "status": {
+        "active": "Actif",
+        "inactive": "Inactif",
+        "confirmed": "Confirmé",
+        "checked_in": "Enregistré",
+        "checked_out": "Parti",
+        "cancelled": "Annulé",
+        "tentative": "Tentatif",
+        "no_show": "Non présentation",
+        "connected": "Connecté",
+        "disconnected": "Déconnecté",
+        "syncing": "Synchronisation",
+        "error": "Erreur",
+        "pending": "En attente",
+        "in_progress": "En cours",
+        "completed": "Terminé",
+        "open": "Ouvert",
+        "assigned": "Assigné",
+        "paid": "Payé",
+        "sent": "Envoyé",
+        "draft": "Brouillon",
+        "overdue": "En retard"
+    },
+    "header": {
+        "searchGuests": "Rechercher Clients",
+        "searchProperties": "Rechercher Propriétés",
+        "quickActions": "Actions Rapides",
+        "newBooking": "Nouvelle Réservation",
+        "newGuest": "Nouveau Client",
+        "switchProperty": "Changer de Propriété",
+        "selectProperty": "Sélectionner une Propriété"
+    },
+    "propertyForm": {
+        "title": "Ajouter une Nouvelle Propriété",
+        "subtitle": "Créez une nouvelle propriété à gérer dans votre PMS",
+        "name": {
+            "label": "Nom de la Propriété",
+            "placeholder": "Grand Hôtel"
+        },
+        "code": {
+            "label": "Code de la Propriété",
+            "placeholder": "GH001",
+            "description": "Identifiant unique pour cette propriété"
+        },
+        "type": {
+            "label": "Type de Propriété",
+            "placeholder": "Sélectionnez un type de propriété"
+        },
+        "types": {
+            "hotel": "Hôtel",
+            "resort": "Complexe",
+            "apartment": "Appartement",
+            "villa": "Villa"
+        },
+        "location": "Emplacement",
+        "address": {
+            "label": "Adresse",
+            "placeholder": "123 Rue Principale"
+        },
+        "city": {
+            "label": "Ville",
+            "placeholder": "Paris"
+        },
+        "country": {
+            "label": "Pays",
+            "placeholder": "France"
+        },
+        "createButton": "Créer la Propriété",
+        "creating": "Création...",
+        "success": "Propriété créée avec succès"
+    },
+    "bookingForm": {
+        "title": "Nouvelle Réservation",
+        "subtitle": "Créer une nouvelle réservation pour un client",
+        "guestEmail": {
+            "label": "Email du Client",
+            "placeholder": "client@exemple.com",
+            "description": "Nous rechercherons les clients existants par email"
+        },
+        "property": {
+            "label": "Propriété",
+            "placeholder": "Sélectionner la propriété"
+        },
+        "dates": "Dates",
+        "checkIn": "Arrivée",
+        "checkOut": "Départ",
+        "adults": "Adultes",
+        "children": "Enfants",
+        "createButton": "Créer la Réservation",
+        "creating": "Création...",
+        "success": "Réservation créée avec succès"
+    },
+    "settings": {
+        "title": "Paramètres",
+        "subtitle": "Gérez vos paramètres de compte et de propriété",
+        "tabs": {
+            "general": "Général",
+            "property": "Propriété",
+            "users": "Utilisateurs",
+            "roles": "Rôles",
+            "notifications": "Notifications",
+            "integrations": "Intégrations"
+        },
+        "general": {
+            "title": "Paramètres Généraux",
+            "subtitle": "Gérez les paramètres généraux de votre organisation",
+            "orgName": "Nom de l'Organisation",
+            "contactEmail": "Email de Contact",
+            "timezone": "Fuseau Horaire",
+            "selectTimezone": "Sélectionner le fuseau horaire",
+            "currency": "Devise par Défaut",
+            "selectCurrency": "Sélectionner la devise",
+            "darkMode": "Mode Sombre",
+            "darkModeDesc": "Activer le mode sombre pour l'interface",
+            "saveChanges": "Enregistrer les Modifications"
+        },
+        "property": {
+            "title": "Paramètres de la Propriété",
+            "subtitle": "Configurez les paramètres par défaut pour vos propriétés",
+            "checkinTime": "Heure d'Arrivée par Défaut",
+            "checkoutTime": "Heure de Départ par Défaut",
+            "autoAssign": "Assignation Auto des Chambres",
+            "autoAssignDesc": "Assigner automatiquement les chambres disponibles à l'arrivée",
+            "requireDeposit": "Exiger un Acompte",
+            "requireDepositDesc": "Exiger un acompte pour les réservations en ligne"
+        },
+        "users": {
+            "title": "Gestion des Utilisateurs",
+            "subtitle": "Gérez les utilisateurs et leur accès au système",
+            "comingSoon": "Gestion des utilisateurs bientôt disponible..."
+        },
+        "roles": {
+            "title": "Gestion des Rôles",
+            "subtitle": "Configurez les rôles et les permissions",
+            "comingSoon": "Gestion des rôles bientôt disponible..."
+        },
+        "notifications": {
+            "title": "Paramètres de Notification",
+            "subtitle": "Configurez quand et comment vous recevez les notifications",
+            "email": "Notifications par Email",
+            "emailDesc": "Recevoir des notifications par email",
+            "newBooking": "Alertes Nouvelle Réservation",
+            "newBookingDesc": "Être notifié lorsqu'une nouvelle réservation est effectuée",
+            "checkinReminders": "Rappels d'Arrivée",
+            "checkinRemindersDesc": "Être rappelé des arrivées à venir",
+            "maintenanceAlerts": "Alertes de Maintenance",
+            "maintenanceAlertsDesc": "Être notifié des nouvelles demandes de maintenance"
+        },
+        "integrations": {
+            "title": "Intégrations",
+            "subtitle": "Se connecter avec des services tiers",
+            "configure": "Configurer",
+            "connect": "Connecter",
+            "paymentProcessing": "Traitement des paiements",
+            "channelManager": "Gestionnaire de canaux"
+        }
+    },
+    "housekeeping": {
+        "title": "Ménage",
+        "subtitle": "Gérez le nettoyage des chambres et les tâches d'inspection",
+        "stats": {
+            "clean": "Propre",
+            "dirty": "Sale",
+            "inspected": "Inspecté",
+            "inProgress": "En cours"
+        },
+        "tabs": {
+            "tasks": "Tâches",
+            "schedule": "Planning",
+            "staff": "Personnel"
+        },
+        "table": {
+            "room": "Chambre",
+            "taskType": "Type de Tâche",
+            "priority": "Priorité",
+            "status": "Statut",
+            "assignedTo": "Assigné à",
+            "estTime": "Temps Est.",
+            "unassigned": "Non assigné"
+        },
+        "taskTypes": {
+            "cleaning": "Nettoyage",
+            "deep_clean": "Grand Nettoyage",
+            "inspection": "Inspection",
+            "turndown": "Couverture"
+        },
+        "schedule": {
+            "title": "Planning Quotidien",
+            "comingSoon": "Vue planning bientôt disponible..."
+        },
+        "staffMgmt": {
+            "title": "Gestion du Personnel",
+            "comingSoon": "Gestion du personnel bientôt disponible..."
+        },
+        "min": "min"
+    },
+    "maintenance": {
+        "title": "Maintenance",
+        "subtitle": "Suivez et gérez les demandes de maintenance",
+        "newTicket": "Nouveau Ticket",
+        "stats": {
+            "openTickets": "Tickets Ouverts",
+            "inProgress": "En Cours",
+            "completedToday": "Terminés Aujourd'hui",
+            "avgResolution": "Résolution Moy."
+        },
+        "tabs": {
+            "open": "Ouverts",
+            "completed": "Terminés",
+            "all": "Tous les Tickets"
+        },
+        "table": {
+            "ticketNumber": "Ticket #",
+            "room": "Chambre",
+            "issue": "Problème",
+            "category": "Catégorie",
+            "priority": "Priorité",
+            "status": "Statut",
+            "assignedTo": "Assigné à",
+            "reported": "Signalé",
+            "unassigned": "Non assigné"
+        },
+        "categories": {
+            "plumbing": "Plomberie",
+            "hvac": "CVC",
+            "electrical": "Électricité",
+            "general": "Général",
+            "furniture": "Mobilier"
+        },
+        "priority": {
+            "urgent": "Urgent",
+            "high": "Haute",
+            "medium": "Moyenne",
+            "normal": "Normale",
+            "low": "Basse"
+        }
+    },
+    "invoices": {
+        "title": "Factures",
+        "subtitle": "Gérez les factures et les paiements",
+        "createInvoice": "Créer Facture",
+        "searchInvoices": "Rechercher factures...",
+        "stats": {
+            "totalOutstanding": "Total Dû",
+            "overdue": "En Retard",
+            "paidThisMonth": "Payé ce Mois",
+            "totalInvoices": "Total Factures"
+        },
+        "tabs": {
+            "all": "Toutes",
+            "draft": "Brouillon",
+            "sent": "Envoyées",
+            "paid": "Payées",
+            "overdue": "En retard"
+        },
+        "table": {
+            "invoiceNumber": "Facture #",
+            "guest": "Client",
+            "issueDate": "Date d'Émission",
+            "dueDate": "Date d'Échéance",
+            "status": "Statut",
+            "total": "Total",
+            "balance": "Solde"
+        },
+        "filters": "Filtres"
+    }
+}
